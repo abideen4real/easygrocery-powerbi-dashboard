@@ -207,10 +207,10 @@ Some figures in the dashboard are **derived**, not raw sums — documented here 
 |---|---|
 | **Project Title** | Easy Grocery Performance Dashboard |
 | **Track** | Advanced Data Analysis and Visualization |
-| **Presented by** | [Insert Your Name] |
-| **Mentor** | [Insert Mentor's Name] |
-| **Group** | [Insert Group Name] |
-| **Contact** | [Insert Contact Email / Phone Number] |
+| **Presented by** | [Abideen Abiola Yisau] |
+| **Mentor** | [Tosin Ilesanmi] |
+| **Group** | [Advanced Data Analysis & Visualizations 001] |
+| **Contact** | [abideen4real@gmail.com/+234-803-067-3320] |
 
 Built as part of an end-of-cohort project assignment using Easy Grocery's simulated transactional dataset (FY1997–1998).
 
